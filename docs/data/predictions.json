@@ -724,7 +724,7 @@
   "drawDate": "2026-12-08",
   "player": "random",
   "createdAt": "2026-12-06T03:20:53.770Z",
-  "hits": null,
+  "hits": 1,
   "numbers": [
    1,
    15,
@@ -734,14 +734,15 @@
    46
   ],
   "reasoning": "Losowanie komputerowe, bez żadnej metody.",
-  "status": "ok"
+  "status": "ok",
+  "drawId": 7441
  },
  {
   "game": "lottoplus",
   "drawDate": "2026-12-08",
   "player": "random",
   "createdAt": "2026-12-06T03:20:53.770Z",
-  "hits": null,
+  "hits": 2,
   "numbers": [
    4,
    13,
@@ -749,6 +750,41 @@
    31,
    35,
    48
+  ],
+  "reasoning": "Losowanie komputerowe, bez żadnej metody.",
+  "status": "ok",
+  "drawId": 7441
+ },
+ {
+  "game": "lotto",
+  "drawDate": "2026-12-10",
+  "player": "random",
+  "createdAt": "2026-12-09T06:52:44.014Z",
+  "hits": null,
+  "numbers": [
+   6,
+   16,
+   18,
+   20,
+   26,
+   43
+  ],
+  "reasoning": "Losowanie komputerowe, bez żadnej metody.",
+  "status": "ok"
+ },
+ {
+  "game": "lottoplus",
+  "drawDate": "2026-12-10",
+  "player": "random",
+  "createdAt": "2026-12-09T06:52:44.015Z",
+  "hits": null,
+  "numbers": [
+   4,
+   13,
+   26,
+   30,
+   36,
+   46
   ],
   "reasoning": "Losowanie komputerowe, bez żadnej metody.",
   "status": "ok"
